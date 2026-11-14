@@ -8,7 +8,6 @@ Current release: **0.0.3**
 
 Repository: <https://github.com/linspectacles/input-devices>
 
-
 <p align="center">
   <a href="https://github.com/brunonlinespace/brunonlinespace/blob/main/linspectacles/input-devices.png">
     <img
@@ -18,6 +17,7 @@ Repository: <https://github.com/linspectacles/input-devices>
     >
   </a>
 </p>
+
 ## What Input Devices is
 
 Input Devices answers a focused question: **what input devices does Linux expose, what event interfaces and capabilities do they report, and how are those devices related to kernel drivers and hardware?**
