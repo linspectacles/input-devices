@@ -9,16 +9,16 @@ Current release: **0.0.3**
 Repository: <https://github.com/linspectacles/input-devices>
 
 <p align="center">
-  <a href="https://github.com/brunonlinespace/brunonlinespace/blob/main/linspectacles/input-devices.png">
+  <a href="https://github.com/linspectacles/linspectacles/blob/main/screenshots/applets/input-devices.png">
     <img
-      src="https://raw.githubusercontent.com/brunonlinespace/brunonlinespace/main/linspectacles/input-devices.png"
+      src="https://raw.githubusercontent.com/linspectacles/linspectacles/main/screenshots/applets/input-devices.png"
       alt="Input Devices screenshot"
       width="900"
     >
   </a>
 </p>
 
-## What Input Devices is
+## Overview
 
 Input Devices answers a focused question: **what input devices does Linux expose, what event interfaces and capabilities do they report, and how are those devices related to kernel drivers and hardware?**
 
@@ -73,16 +73,16 @@ Input Devices does not capture live input, inject events through uinput, remap k
 
 ## Running from source
 
+The standalone launcher imports the `linspectacles_input_devices` package. If your extracted source folder has a different name (for example, `input-devices-main` after downloading from GitHub), rename it to `linspectacles_input_devices` first. Run the following commands from its parent directory:
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install PyQt6
-python3 -m linspectacles_input_devices.standalone
+python3 linspectacles_input_devices/standalone.py
 ```
 
 No input-capture package is required.
-
-No RPM installation instructions are included in this README.
 
 ## LinSpectacles Hub
 
@@ -99,20 +99,22 @@ System-installed applets are discovered by the Hub from its system applet store 
 ```text
 linspectacles_input_devices/
 ├── __init__.py
-├── standalone.py
-├── LICENSE
 ├── applet.json
+├── LICENSE
 ├── README.md
+├── standalone.py
 └── input_devices/
     ├── __init__.py
-    ├── applet.py
     ├── _support.py
+    ├── applet.py
     └── icon.png
 ```
 
 ## Configuration
 
-Input Devices persists implemented presentation preferences only. Those settings do not alter input devices.
+Input Devices saves per-view hidden-column preferences and Metadata Details visibility and layout.
+
+Those settings do not alter input devices.
 
 ## Scope
 
@@ -126,6 +128,7 @@ GNU General Public License v3.0 or later. See [`LICENSE`](LICENSE).
 
 - LinSpectacles organisation: <https://github.com/linspectacles/>
 - LinSpectacles Hub: <https://github.com/linspectacles/linspectacles-hub>
+- LinSpectacles Fedora COPR: <https://copr.fedorainfracloud.org/coprs/brunonlinespace/linspectacles/>
 - Repository: <https://github.com/linspectacles/input-devices>
 - Issues: <https://github.com/linspectacles/input-devices/issues>
 
